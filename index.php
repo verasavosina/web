@@ -54,5 +54,9 @@
 	<ul>
 		<li><a href="lab7/users.php">Классы и ООП (users.php)</a></li>
 	</ul>
+		<h2>Лабораторная работа №8</h2>
+	<ul>
+		<li><a href="lab8/gbook.php">Гостевая книга (MySQL)</a></li>
+	</ul>
 </body>
 </html>
