@@ -1,0 +1,16 @@
+@startuml
+class User {
+  +string name
+  +string login
+  -string password
+  +__construct(name: string, login: string, password: string)
+  +showInfo(): void
+  +__destruct()
+}
+
+class SuperUser extends User {
+  +string role
+  +__construct(name: string, login: string, password: string, role: string)
+  +showInfo(): void
+}
+@enduml

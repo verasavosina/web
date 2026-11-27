@@ -50,5 +50,9 @@
 		<li><a href="lab6/cookie.php">Счётчик визитов (cookie.php)</a></li>
 		<li><a href="lab6/session/page1.php">Сессии (page1.php)</a></li>
 	</ul>
+		<h2>Лабораторная работа №7</h2>
+	<ul>
+		<li><a href="lab7/users.php">Классы и ООП (users.php)</a></li>
+	</ul>
 </body>
 </html>
