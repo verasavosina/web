@@ -51,7 +51,7 @@ if ($result !== null) {
 <form action="<?php echo $_SERVER['PHP_SELF']; ?>" method="post">
 
 <p><label for="num1">Число 1</label><br>
-<input type="text" name="num1" id="num1" required></p>
+<input type="number" step="any" name="num1" id="num1" required>
 
 <p><label for="operator">Оператор</label><br>
 <select name="operator" id="operator">
@@ -62,7 +62,7 @@ if ($result !== null) {
 </select></p>
 
 <p><label for="num2">Число 2</label><br>
-<input type="text" name="num2" id="num2" required></p>
+<input type="number" step="any" name="num2" id="num2" required>
 
 <button type="submit">Считать!</button>
 
