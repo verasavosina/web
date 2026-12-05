@@ -1,11 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/*
-Добавление автозагрузки классов
-*/
 spl_autoload_register(function (string $className): void {
-
 	$className = str_replace('App\\', '', $className);
 	$filePath = __DIR__ . '/src/' . str_replace('\\', '/', $className) . '.php';
 	
@@ -16,22 +12,6 @@ spl_autoload_register(function (string $className): void {
 
 use App\Classes\User;
 use App\Classes\SuperUser;
-
-echo "<h2>Обычные пользователи:</h2>";
-
-$user1 = new User('Иван', 'ivan123', 'pass123');
-$user2 = new User('Мария', 'masha', 'pass456');
-$user3 = new User('Петр', 'petr', 'pass789');
-
-$user1->showInfo();
-$user2->showInfo();
-$user3->showInfo();
-
-echo "<h2>Супер-пользователь:</h2>";
-
-$superUser = new SuperUser('Вера', 'admin', 'superpass', 'Администратор');
-$superUser->showInfo();
-
 ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -40,6 +20,23 @@ $superUser->showInfo();
 	<title>Пользователи</title>
 </head>
 <body>
-	<p>Конец скрипта. Сейчас сработают деструкторы:</p>
+	<h1>Информация о пользователях</h1>
+
+	<?php
+	$user1 = new User('Иван', 'ivan123', 'pass123');
+	$user2 = new User('Мария', 'masha', 'pass456');
+	$user3 = new User('Петр', 'petr', 'pass789');
+
+	$superUser = new SuperUser('Вера', 'admin', 'superpass', 'Администратор');
+
+	echo "<h2>Обычные пользователи:</h2>";
+	$user1->showInfo();
+	$user2->showInfo();
+	$user3->showInfo();
+
+	echo "<h2>Супер-пользователь:</h2>";
+	$superUser->showInfo();
+
+	?>
 </body>
 </html>

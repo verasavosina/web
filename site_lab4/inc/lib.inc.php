@@ -1,10 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/**
- * Функция для отрисовки таблицы умножения.
- */
-function getTable(int $cols = 10, int $rows = 10, string $color = 'yellow'): int
+function drawTable(int $cols = 10, int $rows = 10, string $color = 'yellow'): int
 {
 	static $count = 0;
 	$count++;
@@ -26,9 +23,6 @@ function getTable(int $cols = 10, int $rows = 10, string $color = 'yellow'): int
 	return $count;
 }
 
-/**
- * Функция для отрисовки навигационного меню.
- */
 function getMenu(array $menu, bool $vertical = true): void
 {
 	$class = $vertical ? 'menu' : 'menu horizontal';
