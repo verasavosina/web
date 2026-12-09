@@ -37,6 +37,13 @@ use App\Classes\SuperUser;
 	echo "<h2>Супер-пользователь:</h2>";
 	$superUser->showInfo();
 
+	echo "<hr>";
+	echo "<h2>Удаление пользователей (деструкторы):</h2>";
+
+	unset($user1);
+	unset($user2);
+	unset($user3);
+	unset($superUser);
 	?>
 </body>
 </html>
